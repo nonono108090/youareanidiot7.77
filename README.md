@@ -1,4 +1,6 @@
 #youareanidiot7.77
+
+
 youareanidiotを自分で作ったなんかすごいいやつです。
 自己責任で実行してください。
 元動画
